@@ -1,6 +1,6 @@
 import about from './sections/about/about.js';
 import thesis from './sections/thesis/thesis.js';
-// import publications from './sections/publications/publications.js';
+import publications from './sections/publications/publications.js';
 import projects from './sections/projects/projects.js';
 import interests from './sections/interests/interests.js';
 import contact from './sections/contact/contact.js';

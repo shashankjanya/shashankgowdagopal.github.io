@@ -5,15 +5,15 @@ export default {
     container.innerHTML = `
       <div class="about-content">
         <div class="about-text">
-          <p>
-            I am currently completing my Master's in Aerospace Engineering at the Technical University of Munich. Over the years, through various projects, I have discovered how I work best. I find being goal-oriented far more satisfying than being task-oriented, and I naturally gravitate toward taking full responsibility and accountability for my work. I have also found that dynamic environments and working under time pressure actually help me connect with a team and execute at a higher level.
-          </p>
-          <p>
-            During my Bachelor's, I learned some of my most valuable lessons from projects that ultimately failed. In my Master's, I made entirely new mistakes and learned from those as well. I actively apply these hard-earned lessons to my everyday life, driven by the ambition to build things that leave a genuine mark on the world.
-          </p>
-          <p>
-           Beyond engineering, I am a multi-instrumentalist. My drive to build extends into my downtime, when I spend my hours recreating cinematic music scores in a digital audio workstation or experimenting with pocket-sized hardware development boards.
-          </p>
+<p>
+  I recently completed my Master's in Aerospace Engineering at the Technical University of Munich. Over the years, through various projects, I have discovered how I work best. I find being goal-oriented far more satisfying than being task-oriented, and I naturally take full responsibility and accountability for my work. I have also found that dynamic environments and working under time pressure help me connect with a team and perform at a higher level.
+</p>
+<p>
+  During my Bachelor's, I learned some of my most valuable lessons from projects that ultimately failed. During my Master's, I made entirely new mistakes and learned from those as well. I actively apply these hard-earned lessons to my everyday life, driven by the ambition to build things that leave a genuine mark on the world.
+</p>
+<p>
+  Beyond engineering, I am a multi-instrumentalist. My drive to build extends into my free time, when I recreate cinematic music scores in a digital audio workstation or experiment with pocket-sized hardware development boards.
+</p>
           
           <div class="skills-section-inside">
             
